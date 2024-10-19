@@ -1,7 +1,20 @@
-Welcome to the vscode-pets wiki!
-
-![pluto_idle_8fps](https://github.com/user-attachments/assets/00e85787-014d-4f63-b944-c3c4eba817f0)
-![pluto_walk_8fps](https://github.com/user-attachments/assets/6f1b2d7f-1f59-499a-8763-e66d046800b4)
-![pluto_run_8fps](https://github.com/user-attachments/assets/34fa3585-46af-4c04-9e35-3f64e9045d7f)
-![pluto_lie_8fps](https://github.com/user-attachments/assets/99500c7a-34ad-4e3d-ba34-6de308af17e2)
+# Original
 [doggy1.zip](https://github.com/user-attachments/files/17388439/doggy1.zip)
+
+# Aseprite
+[pluto_aseprite.zip](https://github.com/user-attachments/files/17444282/pluto_aseprite.zip)
+
+# Idle
+![pluto_idle_8fps](https://github.com/user-attachments/assets/5536e28f-b0b2-442f-84e3-3d681cba3184)
+
+# Lie / Swipe
+![pluto_lie_8fps](https://github.com/user-attachments/assets/fdba8939-0512-4ced-8ab2-40930f0a60e4)
+
+# Wark / Wark fast
+![pluto_walk_8fps](https://github.com/user-attachments/assets/c20d78b4-cf59-4701-a142-6ffea0bc44df)
+
+# Run
+![pluto_run_8fps](https://github.com/user-attachments/assets/b311348f-574c-4bf8-b5f4-a3ec49300978)
+
+# With ball
+![pluto_with_ball_8fps](https://github.com/user-attachments/assets/ccc8e501-b477-4e59-b824-6cd77a9dc8fe)
