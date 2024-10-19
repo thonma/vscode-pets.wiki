@@ -12,6 +12,7 @@
 
 # Wark / Wark fast
 ![pluto_walk_8fps](https://github.com/user-attachments/assets/c20d78b4-cf59-4701-a142-6ffea0bc44df)
+![pluto_walk_fast_8fps](https://github.com/user-attachments/assets/dcdd8670-f683-421e-9970-c1819c579afb)
 
 # Run
 ![pluto_run_8fps](https://github.com/user-attachments/assets/b311348f-574c-4bf8-b5f4-a3ec49300978)
